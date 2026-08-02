@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>テイラー展開 | 物理学と数学のノート</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+
+<script>
+MathJax = {
+  tex: { tags: 'ams', inlineMath: [['$', '$']], displayMath: [['$$', '$$']] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="site-title">物理学と数学のノート</a>
+    <nav class="site-nav">
+      <a href="../index.html">トップ</a>
+      <a href="../subjects/physics.html">物理学</a>
+      <a href="../subjects/math.html" aria-current="page">数学</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="breadcrumb"><a href="../index.html">トップ</a> / <a href="../subjects/math.html">数学</a> / テイラー展開</p>
+
+  <div class="note-header">
+    <h1>テイラー展開</h1>
+    <div class="note-meta">
+      <span>分野: 解析学</span>
+      <span>作成日: 2026-08-02</span>
+      <span class="status">状態: 学習中</span>
+    </div>
+  </div>
+
+  <article class="note-body">
+
+    <p>
+      関数 $f(x)$ が点 $x=a$ の近くで何回でも微分可能なとき、$f(x)$ は $a$ のまわりでのべき級数として次のように表せる。
+    </p>
+
+    <div class="eq-block">
+      $$ f(x) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!} (x-a)^n \tag{1} $$
+    </div>
+
+    <p>
+      これがテイラー展開である。$a=0$ の場合は特にマクローリン展開と呼ばれる。
+    </p>
+
+    <h2>直感的な理解</h2>
+    <p>
+      1次の項までで打ち切ると、これは $x=a$ における接線による近似そのものになる。
+      2次、3次と項を増やしていくごとに、関数の曲がり方(2階微分)や、その変化の仕方(3階微分)まで近似に反映されていく。
+    </p>
+
+    <div class="eq-block">
+      $$ e^x = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots \tag{2} $$
+    </div>
+
+    <h2>つまずいた点</h2>
+    <p>
+      級数がもとの関数に「収束する」ことと、各点で「一致する」ことは別問題だと最初は意識していなかった。
+      収束半径の外では展開が意味を持たない場合があるので、どの範囲で成り立つ近似なのかを確認する必要がある。
+    </p>
+
+    <div class="margin-note">
+      <span class="label">MEMO</span>
+      物理の運動方程式を近似するとき($\sin\theta \approx \theta$ など)、これはテイラー展開の1次近似を使っていることに対応する。
+    </div>
+
+  </article>
+
+  <nav class="note-nav">
+    <a href="../subjects/math.html">&larr; 数学の一覧に戻る</a>
+  </nav>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Updated manually — a personal learning log.</p>
+  </div>
+</footer>
+
+</body>
+</html>
